@@ -27,3 +27,17 @@ The following extensions will be needed to support JavaScript/HTML/CSS, running 
 * Liveshare
 * Prettier
 * Project Manager
+
+## Running the app
+
+
+## Deployment (via Github pages)
+1. Configure the homepage in `package.json`: `"homepage": "https://url.com"`
+2. Install gh-pages and configure deployment in `package.json`: `npm install --save gh-pages` or `yarn add gh-pages`
+Under `"scripts"` in `package.json`:
+```
+"predeploy: "npm run build",
+"deploy: gh-pages -d build"
+```
+3. Deploy the project: `npm run deploy`
+See details at https://create-react-app.dev/docs/deployment/
