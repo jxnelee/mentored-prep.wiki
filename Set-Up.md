@@ -4,7 +4,10 @@ Welcome to the mentored-prep set up wiki!
 # Installations
 In order to create a new React app, the following dependencies need to be installed first:
 * command line tools: `xcode-select --install`
-* homebrew: `curl -fsSL -o install.sh https://raw.githubusercontent.com/Homebrew/install/master/install.sh`
+* homebrew:
+```
+curl -fsSL -o install.sh https://raw.githubusercontent.com/Homebrew/install/master/install.sh
+```
 * node: `brew install node`
 
 # Creating the project directory as a React App
