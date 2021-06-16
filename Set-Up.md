@@ -29,7 +29,8 @@ The following extensions will be needed to support JavaScript/HTML/CSS, running 
 * Project Manager
 
 ## Running the app
-
+Run `npm start` or `yarn start`\
+This will run your React App on your localhost.
 
 ## Deployment (via Github pages)
 1. Configure the homepage in `package.json`: `"homepage": "https://url.com"`
@@ -39,5 +40,5 @@ Under `"scripts"` in `package.json`:
 "predeploy: "npm run build",
 "deploy: gh-pages -d build"
 ```
-3. Deploy the project: `npm run deploy`
+3. Deploy the project: `npm run deploy`\
 See details at https://create-react-app.dev/docs/deployment/
