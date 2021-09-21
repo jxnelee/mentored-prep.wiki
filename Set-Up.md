@@ -18,7 +18,7 @@ npm start
 ```
 
 ## Configuring Visual Studio Code
-The following extensions will be needed to support JavaScript/HTML/CSS, running code, linting, livesharing, and formatting
+Download VSCode[VSCode](https://code.visualstudio.com/download). The following extensions will be needed to support JavaScript/HTML/CSS, running code, linting, livesharing, and formatting
 * BabelJS
 * CodeRunner
 * CSS Modules
