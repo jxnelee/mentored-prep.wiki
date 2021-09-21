@@ -11,10 +11,18 @@ curl -fsSL -o install.sh https://raw.githubusercontent.com/Homebrew/install/mast
 * node: `brew install node`
 
 ## Creating the project directory as a React App
+Change directories until you're in the folder where you want your project to be! (use `cd [directory name]` until you get there). Then, use the following commands to create your project folder:
 ```
 npx create-react-app project-name
 cd project-name
 npm start
+```
+For example, if I wanted my project to be called `personal-website`, I'd do
+```
+janelee@Janes-MBP ~ % cd Desktop
+janelee@Janes-MBP Desktop % npx create-react-app personal-website
+janelee@Janes-MBP Desktop % cd personal-website
+janelee@Janes-MBP personal-website % npm start
 ```
 
 ## Configuring Visual Studio Code
