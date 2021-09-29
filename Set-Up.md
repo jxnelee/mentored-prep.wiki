@@ -6,7 +6,7 @@ In order to create a new React app, the following dependencies need to be instal
 * command line tools: `xcode-select --install`
 * homebrew:
 ```
-curl -fsSL -o install.sh https://raw.githubusercontent.com/Homebrew/install/master/install.sh
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 * node: `brew install node`
 
